@@ -536,3 +536,19 @@ textarea{resize:vertical}
   .page-header .mobile-title { display: none; }
   .page-header .brand-copy { margin-top: 12px; }
 }
+
+
+/* Keep DNS platform segments the same height as the provider selector. */
+html #platformSwitcher {
+  height:52px;
+  min-height:52px;
+  max-height:52px;
+  border-radius:14px;
+}
+html #platformSwitcher > .platform-button {
+  height:42px;
+  min-height:42px;
+  max-height:42px;
+  font-size:16px;
+  border-radius:10px;
+}
